@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ToneMe – Korean Personal Color Analysis | 12-Season Test &amp; 56 Drapes</title>
+
+  <meta name="description"
+        content="ToneMe is a Korean personal color analysis, 56-swatch digital draping, and 478-point face shape guide for Android. Discover your 12-season palette, K-beauty makeup shades, and flattering hairstyles.">
+
+  <meta name="keywords"
+        content="ToneMe, Korean personal color analysis, 12-season color test, digital color draping, olive skin undertone, face shape hairstyle guide, K-beauty makeup shades, MoStudio">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#C86D6D">
+  <link rel="canonical" href="https://momoerica106453-netizen.github.io/toneme/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ToneMe – Korean Personal Color Analysis | 12-Season Test &amp; 56 Drapes">
+  <meta property="og:description" content="Find your 12-season personal color, test 56 digital fabric drapes, check olive/neutral undertones, and get tailored K-beauty makeup and hairstyle recommendations.">
+  <meta property="og:url" content="https://momoerica106453-netizen.github.io/toneme/">
+  <meta property="og:site_name" content="ToneMe">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "ToneMe",
+        "alternateName": "ToneMe: Korean Color Analysis",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android",
+        "url": "https://momoerica106453-netizen.github.io/toneme/",
+        "description": "Korean 12-season personal color analysis, 56-swatch digital draping room, and 478-point face shape & K-beauty makeup guide for Android.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "MoStudio",
+          "email": "momoerica106453@gmail.com"
+        },
+        "isRelatedTo": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Parallel Space X",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Android",
+            "url": "https://momoerica106453-netizen.github.io/parallel-spacex/",
+            "downloadUrl": "https://play.google.com/store/apps/details?id=com.momoerica.cloner.gp"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "MoFile",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Android",
+            "url": "https://momoerica106453-netizen.github.io/mofile/",
+            "downloadUrl": "https://play.google.com/store/apps/details?id=com.momoerica.files.gp"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "AcuQi",
+            "applicationCategory": "HealthApplication",
+            "operatingSystem": "Android, iOS, HarmonyOS",
+            "url": "https://momoerica106453-netizen.github.io/acuqi/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does ToneMe analyze my 12-season personal color?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ToneMe combines 12-season color theory, the Korean PCCS tone system, and optical CIE Lab* / ITA° skin analysis from a natural-light selfie—with white-paper white-balance calibration and optional 5-round A/B digital draping."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ToneMe detect olive and neutral skin undertones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ToneMe evaluates warm, cool, neutral, and olive skin undertones, brightness, clarity, and feature contrast, and includes olive-skin color-corrector tips in its 6-chapter report."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is included in the 56-Swatch Free Draping Room?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can swipe through 56 digital fabric drapes across 8 categories (Red, Pink, Yellow, Green, Blue, Purple, Neutrals, and 5 Jewelry Metals including rose gold, champagne gold, and matte silver) right under your chin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my selfies uploaded to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Your selfies, profile, and color reports are processed on your device with no account required."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      color: #261E20;
+      background: #FCF9F7;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { width: min(1100px, calc(100% - 36px)); margin: auto; }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(252, 249, 247, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid #EFE4DF;
+    }
+    .nav {
+      min-height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .logo { font-size: 21px; font-weight: 800; color: #B85A5E; }
+    .nav-links { display: flex; gap: 24px; align-items: center; font-size: 14px; }
+
+    /* BUTTON */
+    .button {
+      display: inline-block;
+      padding: 13px 21px;
+      border-radius: 14px;
+      background: #261E20;
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+    .button-light {
+      background: #FFFFFF;
+      color: #261E20;
+      border: 1px solid #EFE4DF;
+    }
+
+    /* HERO */
+    .hero { padding: 96px 0 84px; text-align: center; }
+    .tag {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 100px;
+      background: #F8E8E6;
+      color: #A84F53;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 22px auto;
+      max-width: 820px;
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      max-width: 680px;
+      margin: 0 auto 30px;
+      font-size: 18px;
+      color: #635558;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
+    .pill-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .pill {
+      padding: 8px 14px;
+      border-radius: 100px;
+      background: #FFFFFF;
+      border: 1px solid #EFE4DF;
+      font-size: 13px;
+      font-weight: 600;
+      color: #4A3D40;
+    }
+
+    /* SECTIONS */
+    section { padding: 72px 0; }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 44px; }
+    .section-head h2 { margin: 0 0 12px; font-size: clamp(26px, 3.5vw, 36px); }
+    .section-head p { margin: 0; color: #635558; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #EFE4DF;
+      border-radius: 20px;
+      padding: 26px;
+    }
+    .card h3 { margin: 0 0 10px; font-size: 18px; }
+    .card p { margin: 0; color: #635558; font-size: 15px; }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #F8E8E6;
+      color: #A84F53;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    /* TABLE */
+    .table-wrap {
+      overflow-x: auto;
+      background: #FFFFFF;
+      border: 1px solid #EFE4DF;
+      border-radius: 20px;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 640px; }
+    th, td { padding: 16px 18px; text-align: left; border-bottom: 1px solid #F3EAE6; font-size: 14px; }
+    th { background: #FAF3F0; font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 14px; max-width: 820px; margin: auto; }
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid #EFE4DF;
+      border-radius: 16px;
+      padding: 22px 24px;
+    }
+    .faq-item h3 { margin: 0 0 8px; font-size: 17px; }
+    .faq-item p { margin: 0; color: #635558; font-size: 15px; }
+
+    /* PRIVACY BANNER */
+    .privacy-box {
+      background: #F8E8E6;
+      border: 1px solid #EED4D0;
+      border-radius: 24px;
+      padding: 40px 32px;
+      text-align: center;
+    }
+    .privacy-box h2 { margin: 0 0 12px; }
+    .privacy-box p { max-width: 660px; margin: 0 auto 24px; color: #4A3D40; }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid #EFE4DF;
+      padding: 32px 0 48px;
+      color: #635558;
+      font-size: 14px;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    @media (max-width: 720px) {
+      .nav-links a:not(.button) { display: none; }
+      .hero { padding: 68px 0 56px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav">
+    <a href="#" class="logo">ToneMe</a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:momoerica106453@gmail.com" class="button">Support</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="tag">ToneMe &middot; Korean Personal Color Analysis</span>
+      <h1>12-season color analysis, 56 digital drapes &amp; face shape guide.</h1>
+      <p class="subtitle">
+        Discover your exact color season, olive or neutral undertone, K-beauty makeup shades,
+        and flattering hairstyles—built on the Korean PCCS tone system and CIE Lab* optical analysis.
+      </p>
+      <div class="cta-row">
+        <a href="#features" class="button">Explore Features</a>
+        <a href="privacy.html" class="button button-light">Privacy Policy</a>
+      </div>
+      <div class="pill-row">
+        <span class="pill">12-Season Diagnosis</span>
+        <span class="pill">56-Swatch Draping Room</span>
+        <span class="pill">478-Point Face Shape</span>
+        <span class="pill">6-Chapter Style Report</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>A Seoul color studio in your pocket.</h2>
+        <p>Everything you need to find flattering clothing palettes, makeup shades, and hairstyles.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Instant 12-Season Analysis</h3>
+          <p>Evaluates warm, cool, neutral, and olive skin undertones, brightness, clarity, and contrast with white-paper white-balance calibration.</p>
+        </div>
+        <div class="card">
+          <h3>5-Round Interactive Draping</h3>
+          <p>Refine your diagnosis with guided A/B comparisons: warm vs. cool, light vs. deep, clear vs. muted, 5-step grayscale, and gold vs. silver.</p>
+        </div>
+        <div class="card">
+          <h3>56-Swatch Free Draping Room</h3>
+          <p>Swipe through 56 digital fabric drapes across 8 categories (Red, Pink, Yellow, Green, Blue, Purple, Neutrals, and 5 Jewelry Metals) under your chin.</p>
+        </div>
+        <div class="card">
+          <h3>478-Point Face Shape Guide</h3>
+          <p>Detects 7 standard face shapes and facial thirds to recommend tailored haircuts and safe hair-dye lightness ranges.</p>
+        </div>
+        <div class="card">
+          <h3>6-Chapter Color &amp; Makeup Report</h3>
+          <p>Includes Best 10 &amp; Worst 5 HEX palettes, PCCS tone formula, K-beauty foundation 17–23 anchors, lip shades, and olive-skin color correction.</p>
+        </div>
+        <div class="card">
+          <h3>Shareable 3:4 Palette Cards</h3>
+          <p>Export clean 3:4 color report cards with your season badge, HEX swatches, and harmonized lucky colors for easy shopping reference.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works">
+    <div class="container">
+      <div class="section-head">
+        <h2>Three steps to your personal palette.</h2>
+        <p>Fast optical calibration paired with interactive draping you can verify with your own eyes.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>Capture in natural light</h3>
+          <p>Take a bare-face selfie with optional white-paper white-balance calibration for accurate optical CIE Lab* and ITA&deg; readings.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>Compare digital drapes</h3>
+          <p>Optionally refine your result through 5 A/B draping rounds and explore all 56 swatches in the Free Draping Room.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>Apply your 6-chapter guide</h3>
+          <p>Use your Best 10 HEX swatches, K-beauty shade anchors, jewelry metals, and face-shape hairstyle tips every day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Studio-grade depth, zero guesswork.</h2>
+        <p>How ToneMe compares with generic beauty filters and manual color quizzes.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>ToneMe</th>
+              <th>Basic Quiz Apps</th>
+              <th>Generic Beauty Filters</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12-Season + Korean PCCS System</td>
+              <td>Full optical + PCCS formula</td>
+              <td>Questionnaire only</td>
+              <td>Not supported</td>
+            </tr>
+            <tr>
+              <td>Olive &amp; Neutral Undertone Check</td>
+              <td>Included + corrector guide</td>
+              <td>Warm / Cool binary only</td>
+              <td>Not supported</td>
+            </tr>
+            <tr>
+              <td>Interactive Digital Draping</td>
+              <td>5-round A/B + 56 swatches</td>
+              <td>None</td>
+              <td>Limited presets</td>
+            </tr>
+            <tr>
+              <td>Face Shape &amp; K-Beauty Guide</td>
+              <td>478-point + 17–23 anchors</td>
+              <td>Generic tips</td>
+              <td>None</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>Frequently asked questions.</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How does ToneMe analyze my 12-season personal color?</h3>
+          <p>ToneMe combines 12-season color theory, the Korean PCCS tone system, and optical CIE Lab* / ITA&deg; skin analysis from a natural-light selfie—with white-paper white-balance calibration and optional 5-round A/B digital draping.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does ToneMe detect olive and neutral skin undertones?</h3>
+          <p>Yes. ToneMe evaluates warm, cool, neutral, and olive skin undertones, brightness, clarity, and feature contrast, and includes olive-skin color-corrector tips in its 6-chapter report.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What is included in the 56-Swatch Free Draping Room?</h3>
+          <p>You can swipe through 56 digital fabric drapes across 8 categories (Red, Pink, Yellow, Green, Blue, Purple, Neutrals, and 5 Jewelry Metals including rose gold, champagne gold, and matte silver) right under your chin.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Are my selfies uploaded to the cloud?</h3>
+          <p>No. Your selfies, profile, and color reports are processed on your device with no account required.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="container">
+      <div class="privacy-box">
+        <h2>Private by design.</h2>
+        <p>
+          Your selfies, profile, and color reports are processed on your device with no account required. Review our full privacy commitment anytime.
+        </p>
+        <a href="privacy.html" class="button">Read Privacy Policy</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer">
+    <div>&copy; 2026 Mo Studio &ndash; ToneMe</div>
+    <div>
+      <a href="https://momoerica106453-netizen.github.io/parallel-spacex/" target="_blank" rel="noopener noreferrer">Parallel Space X</a>
+      &nbsp;&middot;&nbsp;
+      <a href="https://momoerica106453-netizen.github.io/mofile/" target="_blank" rel="noopener noreferrer">MoFile</a>
+      &nbsp;&middot;&nbsp;
+      <a href="https://momoerica106453-netizen.github.io/acuqi/" target="_blank" rel="noopener noreferrer">AcuQi</a>
+      &nbsp;&middot;&nbsp;
+      <a href="privacy.html">Privacy Policy</a>
+      &nbsp;&middot;&nbsp;
+      <a href="mailto:momoerica106453@gmail.com">Support</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

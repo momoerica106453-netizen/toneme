@@ -1,0 +1,26 @@
+# ToneMe
+
+> ToneMe is a Korean personal color analysis, 56-swatch digital draping, and 478-point face shape guide for Android developed by MoStudio. Combining 12-season color theory, the Korean PCCS tone system, and optical CIE Lab* / ITA° skin analysis, ToneMe helps users find their exact color season, K-beauty makeup shades, hair colors, and flattering hairstyles.
+
+## Official Entity Details
+- **Canonical Name**: ToneMe
+- **Google Play Listing Name**: ToneMe: Korean Color Analysis
+- **Developer**: MoStudio
+- **Platform**: Android
+- **Category**: Beauty
+- **Pricing**: Free ($0)
+- **Official Website**: https://momoerica106453-netizen.github.io/toneme/
+- **Privacy Policy**: https://momoerica106453-netizen.github.io/toneme/privacy.html
+- **Support**: momoerica106453@gmail.com
+
+## Core Features
+- **12-Season Personal Color Analysis**: Evaluates warm, cool, neutral, and olive skin undertones, brightness, clarity, and contrast using white-paper white-balance calibration and CIE Lab* / ITA° analysis.
+- **5-Round Interactive Draping & 56-Swatch Draping Room**: Guided A/B draping plus 56 digital fabric drapes across 8 categories (Red, Pink, Yellow, Green, Blue, Purple, Neutrals, and 5 Jewelry Metals).
+- **478-Point Face Shape & Hairstyle Guide**: Detects 7 face shapes and facial thirds for tailored haircut and hair-dye lightness recommendations.
+- **6-Chapter Color & K-Beauty Report**: Best 10 & Worst 5 HEX palettes, PCCS white/gray/black tone formula, foundation 17–23 anchors, lip/blush/eyeshadow tips, olive-skin color correction, and exportable 3:4 palette cards.
+- **On-Device Privacy**: Selfies, profiles, and color reports are processed on-device with no account required.
+
+## Related Apps by MoStudio
+- [Parallel Space X](https://momoerica106453-netizen.github.io/parallel-spacex/): Lightweight Android app cloner for running multiple accounts in isolated spaces (`com.momoerica.cloner.gp`).
+- [MoFile](https://momoerica106453-netizen.github.io/mofile/): Lightweight (~8MB), free, ad-free Android file manager, smart photo categorizer, similar photo cleaner, and interactive GPS photo map (`com.momoerica.files.gp`).
+- [AcuQi](https://momoerica106453-netizen.github.io/acuqi/): Offline-first acupoint and herbal wellness guide featuring WHO-standard acupoint diagrams and food-medicine homology herbs.
